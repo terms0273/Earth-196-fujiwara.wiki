@@ -21,8 +21,8 @@
 
 ## APIリファレンス
 
-* [Java](JavaAPI)
-* [JavaScript](JavaScriptAPI)
+* JavaAPI
+* JavaScriptAPI
 
 ## テスト
 
