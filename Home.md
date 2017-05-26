@@ -1,1 +1,1 @@
-Welcome to the Earth-196-fujiwara wiki!
+Welcome to the earth-one wiki!
